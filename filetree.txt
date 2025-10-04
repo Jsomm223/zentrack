@@ -1,0 +1,79 @@
+zen-track/
+├── backend/
+│   ├── Dockerfile
+│   ├── package.json
+│   ├── tsconfig.json
+│   ├── .env.example
+│   ├── src/
+│   │   ├── main.ts
+│   │   ├── app.module.ts
+│   │   ├── auth/
+│   │   │   ├── auth.module.ts
+│   │   │   ├── auth.service.ts
+│   │   │   ├── auth.controller.ts
+│   │   │   ├── jwt.strategy.ts
+│   │   │   ├── roles.guard.ts
+│   │   ├── users/
+│   │   │   ├── users.module.ts
+│   │   │   ├── users.service.ts
+│   │   │   ├── users.controller.ts
+│   │   │   ├── user.entity.ts
+│   │   ├── projects/
+│   │   │   ├── projects.module.ts
+│   │   │   ├── projects.service.ts
+│   │   │   ├── projects.controller.ts
+│   │   │   ├── project.entity.ts
+│   │   │   ├── project-member.entity.ts
+│   │   ├── issues/
+│   │   │   ├── issues.module.ts
+│   │   │   ├── issues.service.ts
+│   │   │   ├── issues.controller.ts
+│   │   │   ├── issue.entity.ts
+│   │   │   ├── comment.entity.ts
+│   │   ├── workflows/
+│   │   │   ├── workflows.module.ts
+│   │   │   ├── workflows.service.ts
+│   │   │   ├── workflows.controller.ts
+│   │   │   ├── workflow.entity.ts
+│   │   │   ├── workflow-state.entity.ts
+│   │   │   ├── workflow-transition.entity.ts
+│   │   ├── common/
+│   │   │   ├── logger.service.ts
+│   │   │   ├── validation.pipe.ts
+│   │   └── orm.config.ts
+├── frontend/
+│   ├── Dockerfile
+│   ├── package.json
+│   ├── tsconfig.json
+│   ├── .env.example
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── index.tsx
+│   │   ├── App.tsx
+│   │   ├── theme.ts
+│   │   ├── store.ts
+│   │   ├── components/
+│   │   │   ├── Header.tsx
+│   │   │   ├── Login.tsx
+│   │   │   ├── Register.tsx
+│   │   │   ├── ProjectList.tsx
+│   │   │   ├── ProjectDetail.tsx
+│   │   │   ├── IssueList.tsx
+│   │   │   ├── IssueDetail.tsx
+│   │   │   ├── WorkflowEditor.tsx
+│   │   ├── services/
+│   │   │   ├── api.ts
+│   │   │   ├── auth.ts
+│   │   └── hooks/
+│   │       └── useTheme.ts
+├── helm/
+│   ├── Chart.yaml
+│   ├── values.yaml
+│   ├── templates/
+│   │   ├── deployment-backend.yaml
+│   │   ├── service-backend.yaml
+│   │   ├── deployment-frontend.yaml
+│   │   ├── service-frontend.yaml
+│   │   └── ingress.yaml
+└── README.md

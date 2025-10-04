@@ -1,0 +1,17 @@
+backend:
+  image: your-repo/zen-track-backend:latest
+  replicas: 1
+  servicePort: 3000
+
+frontend:
+  image: your-repo/zen-track-frontend:latest
+  replicas: 1
+  servicePort: 80
+
+ingress:
+  enabled: false
+  host: zen-track.example.com
+
+postgres:
+  enabled: true
+  # If enabled, deploys a Postgres instance; else assume external
